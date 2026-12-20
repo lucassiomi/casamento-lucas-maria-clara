@@ -1,0 +1,25 @@
+<dialog id="g-dialog" aria-labelledby="g-edit-title"><form id="g-form">
+ <div class="dialog-header"><div><div class="eyebrow">Planejamento</div><h2 id="g-edit-title">Nova tarefa</h2></div><button type="button" class="icon-btn" data-g="cancel" aria-label="Fechar tarefa"><span data-icon="close"></span></button></div>
+ <div class="dialog-body">
+ <div class="form-grid">
+  <div class="field full"><label for="g-name">Nome da tarefa</label><input id="g-name" required maxlength="200" placeholder="Ex.: conferir o contrato do buffet"></div>
+  <div class="field"><label for="g-category">Categoria</label><input id="g-category" list="g-categories" maxlength="120" required autocomplete="off" placeholder="Escolha ou crie uma categoria"><datalist id="g-categories"></datalist></div>
+  <div class="field"><label for="g-parent">Tarefa principal</label><select id="g-parent"></select></div>
+  <div class="field full"><label for="g-description">Descrição</label><textarea rows="2" id="g-description" maxlength="4000"></textarea></div>
+  <div class="field"><label for="g-start">Início</label><input type="date" id="g-start" required min="2026-12-01" max="2027-12-31"></div>
+  <div class="field"><label for="g-end">Prazo final</label><input type="date" id="g-end" required min="2026-12-01" max="2027-12-31"></div>
+  <label class="field full g-check"><input id="g-milestone" type="checkbox">Marco de um dia</label>
+  <div class="field"><label for="g-person">Responsável</label><input id="g-person" maxlength="160" autocomplete="off" list="g-people" placeholder="A definir"><datalist id="g-people"></datalist></div>
+  <div class="field"><label for="g-priority">Prioridade</label><select id="g-priority"></select></div>
+  <div class="field"><label for="g-status">Status</label><select id="g-status"></select></div>
+  <div class="field"><label for="g-progress">Conclusão (%)</label><input type="number" id="g-progress" required min="0" max="100" step="1"></div>
+  <div class="field full"><label for="g-dep">Depende de</label><select id="g-dep"></select><div id="g-deps"></div><p id="g-warning" class="hint"></p></div>
+  <div class="field full"><label for="g-notes">Observações</label><textarea rows="3" id="g-notes" maxlength="8000"></textarea></div>
+  <div class="field full"><label for="g-files">Anexos</label><div id="g-saved-files"></div><input type="file" id="g-files" multiple accept=".pdf,.docx,.txt,.jpg,.jpeg,.png,.webp"><p class="hint" id="g-files-hint">PDF, DOCX, TXT ou imagens · até 50 MB por arquivo.</p><div id="g-staged"></div></div>
+  <div id="g-children" class="field full"></div>
+ </div></div>
+ <div class="dialog-footer"><button type="button" class="btn ghost" data-g="delete" id="g-delete">Excluir tarefa</button><div class="actions"><button type="button" class="btn secondary" data-g="cancel">Cancelar</button><button class="btn" id="g-submit" type="submit">Salvar tarefa</button></div><p id="g-form-error" role="alert" hidden></p></div>
+</form></dialog>
+<dialog id="g-dates-dialog" aria-labelledby="g-dates-title"><form id="g-dates-form"><div class="dialog-header"><div><div class="eyebrow">Ajustar datas</div><h2 id="g-dates-title"></h2></div><button class="icon-btn" type="button" data-action="close-dialog" aria-label="Fechar"><span data-icon="close"></span></button></div>
+<div class="dialog-body"><div class="form-grid"><div class="field"><label for="g-date-a">Início</label><input type="date" id="g-date-a" min="2026-12-01" max="2027-12-31" required></div><div class="field"><label for="g-date-b">Término</label><input type="date" id="g-date-b" min="2026-12-01" max="2027-12-31" required></div></div><p id="g-date-note" class="g-notes"></p><p role="alert" id="g-date-error"></p></div>
+<div class="dialog-footer"><button type="button" class="btn secondary" data-g="full">Editar tarefa</button><button type="submit" class="btn" id="g-date-save">Salvar datas</button></div></form></dialog>

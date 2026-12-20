@@ -1,0 +1,18 @@
+<section class="page" id="page-chat" aria-labelledby="chat-title" hidden>
+ <div class="page-header"><div><div class="eyebrow">Uma conversa para planejar juntos</div><h1 id="chat-title">Chat do casamento</h1><p>Perguntem, comparem ideias e registrem preferências. Todos que participam do planejamento acompanham a mesma conversa.</p></div><button class="btn secondary" type="button" id="chat-refresh"><span data-icon="refresh"></span>Atualizar</button></div>
+ <div class="chat-layout">
+  <div class="panel chat-panel">
+   <div class="panel-head"><div><h2>Nosso assistente</h2><p>Com o contexto do planejamento e das conversas anteriores.</p></div><span class="pill" id="chat-connection">Carregando</span></div>
+   <div class="chat-notice" id="chat-notice" role="status"></div>
+   <div class="chat-history-tools"><button type="button" class="btn ghost small" id="chat-older" hidden>Ver mensagens anteriores</button></div>
+   <div id="chat-thread" class="chat-thread" role="log" aria-label="Histórico compartilhado do casamento" aria-live="off" tabindex="0"></div>
+   <p class="chat-feedback" id="chat-feedback" role="status" aria-live="polite"></p>
+   <form id="chat-form" class="chat-composer"><label for="chat-message">Sua mensagem para o GPT</label><textarea id="chat-message" name="message" rows="3" maxlength="4000" placeholder="Ex.: Quais decisões devemos priorizar nesta semana?" required></textarea><div class="chat-composer-footer"><span>Visível para todos os participantes.</span><button type="submit" class="btn" id="chat-send" disabled><span data-icon="send"></span>Enviar</button></div></form>
+  </div>
+  <aside class="chat-context" aria-label="Contexto do assistente">
+   <div class="overview-card"><div class="eyebrow">O planejamento como ponto de partida</div><h2>Ele acompanha com vocês</h2><p class="chat-context-copy">Convidados e prioridades, padrinhos, pendências, prazos e responsáveis, escolhas e orçamento.</p><div class="chat-suggestions"><button type="button" class="btn secondary" data-chat-prompt="Quais pendências do casamento devemos priorizar agora?">O que fazer agora?</button><button type="button" class="btn secondary" data-chat-prompt="Resuma o orçamento das opções escolhidas e o que ainda falta cotar.">Como está o orçamento?</button><button type="button" class="btn secondary" data-chat-prompt="Quais informações faltam para comparar nossas opções de fornecedores?">O que falta decidir?</button></div></div>
+   <details class="chat-memory" open><summary>Memória da conversa</summary><p id="chat-memory-text">As decisões e preferências vão sendo resumidas aqui conforme vocês conversam.</p><small id="chat-memory-date"></small></details>
+   <p class="caption">O assistente usa os campos registrados no site. Não lê os arquivos anexados nem faz alterações nos cadastros. Confiram os valores e as sugestões antes de decidir.</p>
+  </aside>
+ </div>
+</section>

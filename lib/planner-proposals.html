@@ -1,0 +1,17 @@
+<section class="provider-proposals" aria-labelledby="provider-proposals-title">
+ <div class="proposal-heading"><div><h3 id="provider-proposals-title">Propostas e orçamentos</h3><p class="hint">Anexe a proposta para identificar fornecedor, contatos, links, menus e adicionais. Revise antes de salvar.</p></div></div>
+ <label class="proposal-upload" for="provider-proposal-files"><span data-icon="upload"></span><span><strong>Adicionar propostas</strong><small>PDF, DOCX, TXT, JPG, PNG ou WebP · até 50 MB por arquivo</small></span></label>
+ <input id="provider-proposal-files" class="proposal-file-input" type="file" multiple accept=".pdf,.docx,.txt,.jpg,.jpeg,.png,.webp">
+ <p class="hint" id="provider-proposal-hint">Os arquivos serão anexados ao salvar. PDF com texto, DOCX e TXT permitem preenchimento automático.</p>
+ <p class="proposal-status" id="provider-proposal-status" role="status" aria-live="polite"></p>
+ <ul id="provider-proposal-list" class="proposal-file-list"></ul>
+ <section id="provider-proposal-review" class="proposal-review" hidden aria-labelledby="proposal-review-title">
+  <h4 id="proposal-review-title">Dados encontrados na proposta</h4><p id="proposal-review-source" class="hint"></p>
+  <div class="field" id="proposal-offer-field" hidden><label for="proposal-offer">Qual menu usar no orçamento? Os demais também serão guardados.</label><select id="proposal-offer"></select></div>
+  <div id="proposal-review-fields"></div>
+  <details class="proposal-evidence"><summary>Ver trecho do valor encontrado</summary><p id="proposal-offer-evidence"></p></details>
+  <p class="hint" id="proposal-review-warnings"></p>
+  <button type="button" class="btn secondary small" id="proposal-apply">Usar os campos marcados</button>
+  <p class="hint">Confira os valores e as condições antes de salvar. Campos já preenchidos só mudam se você os marcar.</p>
+ </section>
+</section>
