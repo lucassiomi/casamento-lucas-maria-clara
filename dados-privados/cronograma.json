@@ -1,0 +1,1372 @@
+{
+  "tasks": [
+    {
+      "id": "budget",
+      "title": "Distribuir o orçamento de sábado",
+      "description": "Faixa de R$ 250 mil a R$ 300 mil, sem a locação do espaço. Separar sexta e domingo e reservar margem para imprevistos.",
+      "category": "Orçamento e gestão financeira",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2026-12-14",
+      "end": "2026-12-28",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "limits",
+      "title": "Definir tetos por fornecedor",
+      "description": "Considerar até 250 convidados, incluindo crianças, taxas, equipe e deslocamentos.",
+      "category": "Orçamento e gestão financeira",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "budget",
+      "start": "2026-12-14",
+      "end": "2026-12-22",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "cash",
+      "title": "Montar calendário de sinais e parcelas",
+      "description": "",
+      "category": "Orçamento e gestão financeira",
+      "owner": "Lucas",
+      "notes": "",
+      "parent": "budget",
+      "start": "2026-12-22",
+      "end": "2027-01-15",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "limits"
+      ]
+    },
+    {
+      "id": "review",
+      "title": "Conferir valores contratados e saldo",
+      "description": "",
+      "category": "Orçamento e gestão financeira",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-06-01",
+      "end": "2027-06-15",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "cash"
+      ]
+    },
+    {
+      "id": "finalpay",
+      "title": "Conferir pagamentos e comprovantes",
+      "description": "",
+      "category": "Orçamento e gestão financeira",
+      "owner": "Lucas",
+      "notes": "",
+      "parent": "",
+      "start": "2027-11-10",
+      "end": "2027-12-02",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "review"
+      ]
+    },
+    {
+      "id": "advisor",
+      "title": "Assessoria completa contratada",
+      "description": "Contratação já confirmada pelo casal.",
+      "category": "Assessoria e cerimonial",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "priority": "high",
+      "status": "done",
+      "progress": 100,
+      "milestone": true,
+      "deps": []
+    },
+    {
+      "id": "brief",
+      "title": "Alinhar escopo, contatos e reuniões",
+      "description": "",
+      "category": "Assessoria e cerimonial",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2026-12-14",
+      "end": "2026-12-21",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "advisor"
+      ]
+    },
+    {
+      "id": "run",
+      "title": "Aprovar roteiro com o cerimonial",
+      "description": "",
+      "category": "Assessoria e cerimonial",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-10-10",
+      "end": "2027-11-12",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "brief"
+      ]
+    },
+    {
+      "id": "list",
+      "title": "Revisar lista e grupos familiares",
+      "description": "Até 250 pessoas, contando adultos e crianças. Conferir os grupos na aba Convidados.",
+      "category": "Convidados",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2026-12-14",
+      "end": "2027-01-20",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "kids",
+      "title": "Identificar idades e necessidades alimentares",
+      "description": "",
+      "category": "Convidados",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "list",
+      "start": "2027-01-05",
+      "end": "2027-01-20",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "rsvp",
+      "title": "Acompanhar confirmações de presença",
+      "description": "",
+      "category": "Convidados",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-09-01",
+      "end": "2027-11-04",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "invite"
+      ]
+    },
+    {
+      "id": "count",
+      "title": "Fechar número de adultos e crianças",
+      "description": "",
+      "category": "Convidados",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-11-05",
+      "end": "2027-11-05",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": true,
+      "deps": [
+        "rsvp"
+      ]
+    },
+    {
+      "id": "pairs",
+      "title": "Escolher padrinhos, madrinhas e pares",
+      "description": "",
+      "category": "Padrinhos e madrinhas",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-01-10",
+      "end": "2027-02-20",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "ask",
+      "title": "Entregar os convites dos padrinhos",
+      "description": "",
+      "category": "Padrinhos e madrinhas",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-03-01",
+      "end": "2027-04-25",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "pairs"
+      ]
+    },
+    {
+      "id": "outfits",
+      "title": "Enviar orientações de trajes e chegada",
+      "description": "",
+      "category": "Padrinhos e madrinhas",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-06-01",
+      "end": "2027-07-10",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "ask"
+      ]
+    },
+    {
+      "id": "priest",
+      "title": "Padre Fernando definido",
+      "description": "Cerimônia às 11h em Itapetininga.",
+      "category": "Igreja e cerimônia religiosa",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "priority": "high",
+      "status": "done",
+      "progress": 100,
+      "milestone": true,
+      "deps": []
+    },
+    {
+      "id": "church",
+      "title": "Confirmar reserva e regras da igreja",
+      "description": "Confirmar com a secretaria o horário das 11h, documentos e regras para decoração e música.",
+      "category": "Igreja e cerimônia religiosa",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2026-12-14",
+      "end": "2027-01-12",
+      "priority": "high",
+      "status": "done",
+      "progress": 100,
+      "milestone": false,
+      "deps": [
+        "priest"
+      ]
+    },
+    {
+      "id": "churchdocs",
+      "title": "Organizar documentos e preparação religiosa",
+      "description": "",
+      "category": "Igreja e cerimônia religiosa",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-05-01",
+      "end": "2027-09-10",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "church"
+      ]
+    },
+    {
+      "id": "readings",
+      "title": "Escolher leituras, leitores e cortejo",
+      "description": "",
+      "category": "Igreja e cerimônia religiosa",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-09-15",
+      "end": "2027-10-20",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "church"
+      ]
+    },
+    {
+      "id": "ceremony",
+      "title": "Cerimônia às 11h em Itapetininga",
+      "description": "",
+      "category": "Igreja e cerimônia religiosa",
+      "owner": "Padre Fernando",
+      "notes": "",
+      "parent": "",
+      "start": "2027-12-04",
+      "end": "2027-12-04",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": true,
+      "deps": [
+        "churchdocs",
+        "readings"
+      ]
+    },
+    {
+      "id": "venue",
+      "title": "Império Village contratado",
+      "description": "Sarapuí, de sexta-feira a domingo.",
+      "category": "Local e infraestrutura",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "priority": "high",
+      "status": "done",
+      "progress": 100,
+      "milestone": true,
+      "deps": []
+    },
+    {
+      "id": "visit",
+      "title": "Fazer visita técnica ao espaço",
+      "description": "Checar acesso, montagem, energia, gerador, cozinha, chuva e horários de entrada e saída.",
+      "category": "Local e infraestrutura",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-01-15",
+      "end": "2027-02-20",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "venue"
+      ]
+    },
+    {
+      "id": "floor",
+      "title": "Aprovar planta, circulação e plano de chuva",
+      "description": "",
+      "category": "Local e infraestrutura",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-06-05",
+      "end": "2027-08-10",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "visit"
+      ]
+    },
+    {
+      "id": "tasting",
+      "title": "Degustações realizadas",
+      "description": "Gustavo Riesch e L’Espai.",
+      "category": "Buffet e gastronomia",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "priority": "high",
+      "status": "done",
+      "progress": 100,
+      "milestone": true,
+      "deps": []
+    },
+    {
+      "id": "buffet",
+      "title": "Escolher e contratar o buffet",
+      "description": "Comparar propostas por adulto, criança, equipe, frete, seguro e duração.",
+      "category": "Buffet e gastronomia",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2026-12-14",
+      "end": "2027-02-15",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "tasting"
+      ]
+    },
+    {
+      "id": "menus",
+      "title": "Comparar menus e adicionais",
+      "description": "Revisar as opções de Gustavo Riesch e L’Espai e as demais propostas recebidas.",
+      "category": "Buffet e gastronomia",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "buffet",
+      "start": "2026-12-14",
+      "end": "2027-01-25",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "tasting"
+      ]
+    },
+    {
+      "id": "signfood",
+      "title": "Revisar contrato e negociar condições",
+      "description": "",
+      "category": "Buffet e gastronomia",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "buffet",
+      "start": "2027-01-26",
+      "end": "2027-02-15",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "menus",
+        "limits"
+      ]
+    },
+    {
+      "id": "menuok",
+      "title": "Fechar cardápio e restrições alimentares",
+      "description": "",
+      "category": "Buffet e gastronomia",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-09-05",
+      "end": "2027-10-15",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "buffet"
+      ]
+    },
+    {
+      "id": "sendcount",
+      "title": "Enviar quantidades finais ao buffet",
+      "description": "",
+      "category": "Buffet e gastronomia",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-11-06",
+      "end": "2027-11-12",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "count",
+        "menuok"
+      ]
+    },
+    {
+      "id": "bar",
+      "title": "Comparar bares, bebidas e taxas de rolha",
+      "description": "",
+      "category": "Bebidas e bar",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-02-18",
+      "end": "2027-04-20",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "buffet"
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Fechar quantidades, gelo e entrega",
+      "description": "",
+      "category": "Bebidas e bar",
+      "owner": "Lucas",
+      "notes": "",
+      "parent": "",
+      "start": "2027-11-06",
+      "end": "2027-11-19",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "bar",
+        "count"
+      ]
+    },
+    {
+      "id": "flowers",
+      "title": "Definir flores e decoração da igreja",
+      "description": "",
+      "category": "Decoração da igreja",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-03-01",
+      "end": "2027-05-15",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "church"
+      ]
+    },
+    {
+      "id": "altar",
+      "title": "Confirmar montagem e retirada na igreja",
+      "description": "",
+      "category": "Decoração da igreja",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-10-05",
+      "end": "2027-11-10",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "flowers"
+      ]
+    },
+    {
+      "id": "partydecor",
+      "title": "Contratar decoração da festa",
+      "description": "",
+      "category": "Decoração da festa",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-01-10",
+      "end": "2027-03-15",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "limits"
+      ]
+    },
+    {
+      "id": "mood",
+      "title": "Selecionar referências, paleta e flores",
+      "description": "",
+      "category": "Decoração da festa",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "partydecor",
+      "start": "2027-01-10",
+      "end": "2027-01-31",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "sample",
+      "title": "Aprovar mesa piloto e mobiliário",
+      "description": "",
+      "category": "Decoração da festa",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-08-15",
+      "end": "2027-09-20",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "floor",
+        "partydecor"
+      ]
+    },
+    {
+      "id": "photo",
+      "title": "Avaliar proposta de Thiago Nicolau",
+      "description": "Proposta de R$ 30 mil para foto e vídeo, em avaliação. Confirmar cobertura, equipe, deslocamento e entregas.",
+      "category": "Fotografia e filmagem",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2026-12-14",
+      "end": "2027-01-10",
+      "priority": "high",
+      "status": "doing",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "photosign",
+      "title": "Contratar foto e vídeo",
+      "description": "",
+      "category": "Fotografia e filmagem",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-01-11",
+      "end": "2027-02-10",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "photo",
+        "limits"
+      ]
+    },
+    {
+      "id": "shots",
+      "title": "Enviar lista de fotos e momentos importantes",
+      "description": "",
+      "category": "Fotografia e filmagem",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-10-15",
+      "end": "2027-11-18",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "photosign"
+      ]
+    },
+    {
+      "id": "choir",
+      "title": "Escolher músicos para a cerimônia",
+      "description": "",
+      "category": "Música da igreja",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-02-10",
+      "end": "2027-04-15",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "church"
+      ]
+    },
+    {
+      "id": "songs",
+      "title": "Aprovar repertório com a igreja",
+      "description": "",
+      "category": "Música da igreja",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-08-01",
+      "end": "2027-09-20",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "choir"
+      ]
+    },
+    {
+      "id": "band",
+      "title": "Reservar banda e DJ",
+      "description": "Comparar duração, intervalos, transporte, hospedagem e necessidades técnicas.",
+      "category": "Bandas, DJ e entretenimento",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2026-12-20",
+      "end": "2027-02-28",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "limits"
+      ]
+    },
+    {
+      "id": "playlist",
+      "title": "Alinhar repertório e músicas especiais",
+      "description": "",
+      "category": "Bandas, DJ e entretenimento",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-09-01",
+      "end": "2027-10-25",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "band"
+      ]
+    },
+    {
+      "id": "sound",
+      "title": "Contratar som, palco e iluminação",
+      "description": "",
+      "category": "Som e iluminação",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-03-05",
+      "end": "2027-05-15",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "band",
+        "visit"
+      ]
+    },
+    {
+      "id": "test",
+      "title": "Agendar passagem de som e testes",
+      "description": "",
+      "category": "Som e iluminação",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-11-01",
+      "end": "2027-11-25",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "sound"
+      ]
+    },
+    {
+      "id": "sweet",
+      "title": "Degustar e contratar doces, bolo e bem-casados",
+      "description": "",
+      "category": "Doces, bolo e bem-casados",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-03-15",
+      "end": "2027-05-31",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "sweetsize",
+      "title": "Aprovar sabores, embalagens e quantidades",
+      "description": "",
+      "category": "Doces, bolo e bem-casados",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-09-01",
+      "end": "2027-10-30",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "identity",
+      "title": "Definir identidade visual e papelaria",
+      "description": "",
+      "category": "Convites e papelaria",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-01-20",
+      "end": "2027-03-01",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "savethedate",
+      "title": "Enviar aviso da data",
+      "description": "",
+      "category": "Convites e papelaria",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-03-05",
+      "end": "2027-04-04",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "identity",
+        "list"
+      ]
+    },
+    {
+      "id": "invite",
+      "title": "Produzir e enviar convites",
+      "description": "",
+      "category": "Convites e papelaria",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-06-15",
+      "end": "2027-08-31",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "savethedate"
+      ]
+    },
+    {
+      "id": "print",
+      "title": "Imprimir menus e sinalização",
+      "description": "",
+      "category": "Convites e papelaria",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-11-06",
+      "end": "2027-11-20",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "count",
+        "menuok"
+      ]
+    },
+    {
+      "id": "dress",
+      "title": "Escolher vestido e ateliê",
+      "description": "",
+      "category": "Vestido da noiva",
+      "owner": "Maria Clara",
+      "notes": "",
+      "parent": "",
+      "start": "2026-12-15",
+      "end": "2027-03-15",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "fitting",
+      "title": "Programar provas e ajustes do vestido",
+      "description": "",
+      "category": "Vestido da noiva",
+      "owner": "Maria Clara",
+      "notes": "",
+      "parent": "",
+      "start": "2027-06-01",
+      "end": "2027-11-15",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "dress"
+      ]
+    },
+    {
+      "id": "suit",
+      "title": "Escolher traje e acessórios do noivo",
+      "description": "",
+      "category": "Traje do noivo",
+      "owner": "Lucas",
+      "notes": "",
+      "parent": "",
+      "start": "2027-05-01",
+      "end": "2027-08-15",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "tailor",
+      "title": "Fazer prova final e retirar o traje",
+      "description": "",
+      "category": "Traje do noivo",
+      "owner": "Lucas",
+      "notes": "",
+      "parent": "",
+      "start": "2027-11-01",
+      "end": "2027-11-26",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "suit"
+      ]
+    },
+    {
+      "id": "beauty",
+      "title": "Reservar maquiagem, cabelo e barbeiro",
+      "description": "Combinar locais e horários para que os dois estejam prontos antes da cerimônia das 11h.",
+      "category": "Beleza e preparação dos noivos",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-02-15",
+      "end": "2027-05-10",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "trial",
+      "title": "Fazer prévia de cabelo e maquiagem",
+      "description": "",
+      "category": "Beleza e preparação dos noivos",
+      "owner": "Maria Clara",
+      "notes": "",
+      "parent": "",
+      "start": "2027-09-01",
+      "end": "2027-10-25",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "beauty"
+      ]
+    },
+    {
+      "id": "groom",
+      "title": "Confirmar o dia do noivo",
+      "description": "",
+      "category": "Beleza e preparação dos noivos",
+      "owner": "Lucas",
+      "notes": "",
+      "parent": "",
+      "start": "2027-10-01",
+      "end": "2027-11-10",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "beauty"
+      ]
+    },
+    {
+      "id": "rings",
+      "title": "Escolher alianças e gravação",
+      "description": "",
+      "category": "Alianças",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-04-01",
+      "end": "2027-07-15",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "ringcheck",
+      "title": "Conferir medidas e retirar alianças",
+      "description": "",
+      "category": "Alianças",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-09-01",
+      "end": "2027-10-10",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "rings"
+      ]
+    },
+    {
+      "id": "civil",
+      "title": "Consultar cartório sobre documentos e prazos",
+      "description": "",
+      "category": "Documentação e casamento civil",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-04-01",
+      "end": "2027-05-15",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": []
+    },
+    {
+      "id": "papers",
+      "title": "Organizar habilitação, testemunhas e data do civil",
+      "description": "Ajustar o prazo à orientação do cartório escolhido.",
+      "category": "Documentação e casamento civil",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-08-15",
+      "end": "2027-11-01",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "civil"
+      ]
+    },
+    {
+      "id": "beds",
+      "title": "Distribuir as 100 vagas do hotel",
+      "description": "Conferir a marcação de hotel em Convidados e combinar a divisão dos quartos.",
+      "category": "Hospedagem",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-04-05",
+      "end": "2027-07-15",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "list",
+        "venue"
+      ]
+    },
+    {
+      "id": "rooms",
+      "title": "Confirmar quartos, entradas e saídas",
+      "description": "",
+      "category": "Hospedagem",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-11-06",
+      "end": "2027-11-19",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "beds",
+        "count"
+      ]
+    },
+    {
+      "id": "shuttle",
+      "title": "Cotar transporte entre Itapetininga e Sarapuí",
+      "description": "",
+      "category": "Transporte e logística",
+      "owner": "Lucas",
+      "notes": "",
+      "parent": "",
+      "start": "2027-04-01",
+      "end": "2027-06-30",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "visit"
+      ]
+    },
+    {
+      "id": "routes",
+      "title": "Divulgar horários, rotas e pontos de encontro",
+      "description": "",
+      "category": "Transporte e logística",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-11-10",
+      "end": "2027-11-23",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "shuttle",
+        "count"
+      ]
+    },
+    {
+      "id": "recreation",
+      "title": "Contratar recreação infantil",
+      "description": "",
+      "category": "Recreação infantil",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-05-10",
+      "end": "2027-07-30",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "kids"
+      ]
+    },
+    {
+      "id": "childsafe",
+      "title": "Validar equipe, faixas etárias e espaço infantil",
+      "description": "",
+      "category": "Recreação infantil",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-10-10",
+      "end": "2027-11-15",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "recreation",
+        "floor"
+      ]
+    },
+    {
+      "id": "friday",
+      "title": "Planejar recepção de sexta e orçamento à parte",
+      "description": "",
+      "category": "Recepção de sexta-feira",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-07-01",
+      "end": "2027-09-30",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "venue"
+      ]
+    },
+    {
+      "id": "welcome",
+      "title": "Recepcionar os hóspedes no Império Village",
+      "description": "",
+      "category": "Recepção de sexta-feira",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-12-03",
+      "end": "2027-12-03",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": true,
+      "deps": [
+        "friday",
+        "rooms"
+      ]
+    },
+    {
+      "id": "sunday",
+      "title": "Definir o almoço de domingo e a equipe",
+      "description": "",
+      "category": "Almoço de domingo",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-08-01",
+      "end": "2027-10-15",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "venue"
+      ]
+    },
+    {
+      "id": "lunch",
+      "title": "Almoço de domingo e saída dos hóspedes",
+      "description": "",
+      "category": "Almoço de domingo",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-12-05",
+      "end": "2027-12-05",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": true,
+      "deps": [
+        "sunday"
+      ]
+    },
+    {
+      "id": "briefing",
+      "title": "Distribuir roteiro e contatos de emergência",
+      "description": "",
+      "category": "Operação do dia do casamento",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-11-15",
+      "end": "2027-11-28",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "run"
+      ]
+    },
+    {
+      "id": "setup",
+      "title": "Conferir montagem e fornecedores",
+      "description": "",
+      "category": "Operação do dia do casamento",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-12-03",
+      "end": "2027-12-04",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "briefing",
+        "test"
+      ]
+    },
+    {
+      "id": "wedding",
+      "title": "Festa no Império Village · Sarapuí",
+      "description": "",
+      "category": "Operação do dia do casamento",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-12-04",
+      "end": "2027-12-04",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": true,
+      "deps": [
+        "ceremony",
+        "setup"
+      ]
+    },
+    {
+      "id": "returns",
+      "title": "Conferir devoluções e acertos finais",
+      "description": "",
+      "category": "Pós-casamento",
+      "owner": "Assessoria",
+      "notes": "",
+      "parent": "",
+      "start": "2027-12-05",
+      "end": "2027-12-10",
+      "priority": "high",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "wedding"
+      ]
+    },
+    {
+      "id": "thanks",
+      "title": "Agradecer aos convidados e acompanhar fotos",
+      "description": "",
+      "category": "Pós-casamento",
+      "owner": "Casal",
+      "notes": "",
+      "parent": "",
+      "start": "2027-12-06",
+      "end": "2027-12-31",
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "milestone": false,
+      "deps": [
+        "wedding"
+      ]
+    }
+  ],
+  "revision": 1,
+  "files": []
+}
