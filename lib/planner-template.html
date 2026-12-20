@@ -125,7 +125,7 @@
 <script id="initial-data" type="application/json">null</script>
 <script>
 'use strict';
-const CLOUD_MODE=location.protocol!=='file:'&&location.hostname==="casamento-lucas-maria-clara.enter-6138.chatgpt.site";
+const CLOUD_MODE=['http:', 'https:'].includes(location.protocol);
 
 const ICONS={
  timeline:'<path d="M3 3v18h18M6 6h7v2H6zM10 11h9v2h-9zM7 16h8v2H7z"/>',

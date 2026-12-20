@@ -45,3 +45,7 @@ next-env.d.ts
 /outputs/
 /work/
 /public/vendor/
+
+/previa-privada.html
+*.tsbuildinfo
+.dev.vars*

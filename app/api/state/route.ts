@@ -4,7 +4,7 @@ import { validateState } from '../../../lib/state-model.mjs';
 import { applyDelta, SyncConflict } from '../../../lib/sync-model.mjs';
 import {reviewActor} from '../../../lib/review-model.mjs';
 import {authorizeReviews,ReviewPermissionError} from '../../../lib/review-permissions.mjs';
-import { seedState } from '../../../lib/seed-data';
+import snapshot from '../../../dados-privados/planejamento.json';
 import { listProposalMetadata } from '../../../lib/proposal-storage.mjs';
 
 export const dynamic='force-dynamic';
@@ -17,7 +17,7 @@ async function readPlan(){
  if(!env.DB)throw new Error('Banco de dados indisponível.');
  let row=await env.DB.prepare('SELECT state_json, revision FROM wedding_plans WHERE id = ?').bind(PLAN_ID).first<{state_json:string;revision:number}>();
  if(!row){
-  const initial=validateState(seedState);
+  const initial=validateState(snapshot.state);
   await env.DB.prepare('INSERT OR IGNORE INTO wedding_plans (id,state_json,revision,updated_at) VALUES (?,?,0,?)').bind(PLAN_ID,JSON.stringify(initial),new Date().toISOString()).run();
   row=await env.DB.prepare('SELECT state_json, revision FROM wedding_plans WHERE id = ?').bind(PLAN_ID).first<{state_json:string;revision:number}>();
  }
